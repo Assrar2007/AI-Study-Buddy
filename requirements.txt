@@ -1,7 +1,12 @@
-streamlit
-transformers
-torch
-pymupdf
-reportlab
-openai-whisper
-sentencepiece
+# Linux hosts (such as Streamlit Community Cloud) get the CPU build of PyTorch.
+# The default Linux build adds several gigabytes of NVIDIA libraries this app doesn't need.
+--find-links https://download.pytorch.org/whl/cpu/torch/
+torch==2.16.0+cpu ; sys_platform == "linux"
+torch>=2.6,<3 ; sys_platform != "linux"
+
+streamlit>=1.69,<2
+transformers>=5.0,<6
+sentencepiece>=0.2,<1
+openai-whisper==20250625
+pymupdf>=1.24,<3
+reportlab>=4.2,<6

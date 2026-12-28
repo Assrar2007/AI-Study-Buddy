@@ -1,0 +1,26 @@
+[server]
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "sans-serif"
+headingFont = "serif"
+baseRadius = "6px"
+buttonRadius = "6px"
+showWidgetBorder = true
+
+[theme.light]
+primaryColor = "#1D4ED8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF3F9"
+textColor = "#16202E"
+borderColor = "#C6D1DE"
+
+[theme.dark]
+primaryColor = "#3B6FE0"
+backgroundColor = "#111926"
+secondaryBackgroundColor = "#1B2636"
+textColor = "#E8EDF4"
+borderColor = "#38475C"
